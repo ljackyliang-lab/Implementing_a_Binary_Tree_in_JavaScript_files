@@ -1,0 +1,13 @@
+{
+  "name": "binary-tree",
+  "version": "1.0.0",
+  "description": "Binary Tree Implementation in JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^27.0.6"
+  }
+}
